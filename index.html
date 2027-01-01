@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Para ti, Roman ♡</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<audio id="music" loop preload="auto"></audio>
+
+<main id="app">
+<section class="page active" id="p1">
+  <div class="gold-frame"></div><div class="fireworks"></div>
+  <div class="hero">
+    <p class="tiny">PARA ROMAN ♡</p>
+    <h1>Feliz Año Nuevo</h1>
+    <div class="year"><span>202</span><b id="yearDigit">6</b></div>
+    <button onclick="go(2)">Abrir mi sorpresa</button>
+  </div>
+</section>
+
+<section class="page" id="p2">
+  <div class="paper-wrap">
+    <div class="envelope" id="env" onclick="openLetter()">
+      <div class="flap"></div><div class="seal">♡</div><div class="env-name">Para Roman</div>
+    </div>
+    <article class="letter" id="letter">
+      <h2>Para ti</h2>
+      <p id="letterText">Aquí irá nuestra carta...</p>
+      <div class="photo-placeholder">Tu foto aquí ♡</div>
+      <small>qué bonito fue mi 2026 a tu lado</small>
+    </article>
+  </div>
+  <button class="next" onclick="go(3)">Nuestro 2026 →</button>
+</section>
+
+<section class="page" id="p3">
+  <h2>Nuestro 2026</h2>
+  <p class="hint">Toca cada recuerdo para descubrirlo.</p>
+  <div class="memories" id="memories"></div>
+  <button class="next" onclick="go(4)">Mis deseos →</button>
+</section>
+
+<section class="page" id="p4">
+  <h2>Mis deseos para ti</h2><p class="hint">12 uvas, 12 deseos.</p>
+  <div class="grapes" id="grapes"></div>
+  <button class="next" onclick="go(5)">Pide un deseo →</button>
+</section>
+
+<section class="page night" id="p5">
+  <div class="stars"></div><h2>Pide un deseo ✨</h2>
+  <div class="rocket" id="rocket">🚀</div>
+  <button onclick="launch()">Encender la mecha</button>
+  <div id="gift" class="gift" onclick="surprise()">🎁</div>
+  <p id="surpriseText"></p>
+</section>
+
+<section class="page final" id="p6">
+  <div class="moon">☾</div><div class="lanterns">🏮　🏮　🏮</div>
+  <article>
+    <p>Querido Roman:</p>
+    <p id="finalText">Aquí irá la carta final.</p>
+    <h3>Te deseo un Feliz Año Nuevo 2027</h3>
+    <p>Con amor,<br>Amairany ♡</p>
+  </article>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
